@@ -4,7 +4,7 @@
   "mainDocumentUrl": "https://kirsehirmanset.com/haber/perakende-urunlerde-yerli-uretim-logosunda-tam-uyum-hedefi-logo-yoksa-3973-lira-ceza-b505c",
   "finalDisplayedUrl": "https://kirsehirmanset.com/haber/perakende-urunlerde-yerli-uretim-logosunda-tam-uyum-hedefi-logo-yoksa-3973-lira-ceza-b505c",
   "finalUrl": "https://kirsehirmanset.com/haber/perakende-urunlerde-yerli-uretim-logosunda-tam-uyum-hedefi-logo-yoksa-3973-lira-ceza-b505c",
-  "fetchTime": "2026-12-11T22:05:59.767Z",
+  "fetchTime": "2026-12-12T20:53:05.160Z",
   "gatherMode": "navigation",
   "runtimeError": {
     "code": "ERRORED_DOCUMENT_REQUEST",
@@ -18,7 +18,7 @@
   "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
   "environment": {
     "hostUserAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
-    "benchmarkIndex": 3744.5,
+    "benchmarkIndex": 2740.5,
     "credits": {}
   },
   "audits": {
@@ -2424,1045 +2424,1045 @@
   "timing": {
     "entries": [
       {
-        "startTime": 895.66,
+        "startTime": 1017.7,
         "name": "lh:config",
-        "duration": 307.99,
+        "duration": 399.02,
         "entryType": "measure"
       },
       {
-        "startTime": 896.78,
+        "startTime": 1019.49,
         "name": "lh:config:resolveArtifactsToDefns",
-        "duration": 20.7,
+        "duration": 27.83,
         "entryType": "measure"
       },
       {
-        "startTime": 1203.8,
+        "startTime": 1416.88,
         "name": "lh:runner:gather",
-        "duration": 6813.18,
+        "duration": 5853.46,
         "entryType": "measure"
       },
       {
-        "startTime": 1255.19,
+        "startTime": 1478.38,
         "name": "lh:driver:connect",
-        "duration": 4.41,
+        "duration": 5.72,
         "entryType": "measure"
       },
       {
-        "startTime": 1259.76,
+        "startTime": 1484.28,
         "name": "lh:driver:navigate",
-        "duration": 11.28,
+        "duration": 7.92,
         "entryType": "measure"
       },
       {
-        "startTime": 1271.31,
+        "startTime": 1492.48,
         "name": "lh:gather:getBenchmarkIndex",
-        "duration": 1005.73,
+        "duration": 1005.43,
         "entryType": "measure"
       },
       {
-        "startTime": 2277.28,
+        "startTime": 2498.11,
         "name": "lh:gather:getVersion",
-        "duration": 0.8,
+        "duration": 0.91,
         "entryType": "measure"
       },
       {
-        "startTime": 2278.19,
+        "startTime": 2499.08,
         "name": "lh:gather:getDevicePixelRatio",
-        "duration": 0.78,
+        "duration": 1.27,
         "entryType": "measure"
       },
       {
-        "startTime": 2279.28,
+        "startTime": 2500.73,
         "name": "lh:prepare:navigationMode",
-        "duration": 19.24,
+        "duration": 22.55,
         "entryType": "measure"
       },
       {
-        "startTime": 2279.88,
+        "startTime": 2501.82,
         "name": "lh:gather:getVersion",
+        "duration": 0.64,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 2514.92,
+        "name": "lh:storage:clearDataForOrigin",
+        "duration": 3.17,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 2518.18,
+        "name": "lh:storage:clearBrowserCaches",
+        "duration": 3.64,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 2522.43,
+        "name": "lh:gather:prepareThrottlingAndNetwork",
+        "duration": 0.83,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 2540.83,
+        "name": "lh:driver:navigate",
+        "duration": 4312.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7253.83,
+        "name": "lh:computed:NetworkRecords",
+        "duration": 1.34,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7270.64,
+        "name": "lh:runner:audit",
+        "duration": 69.57,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7270.73,
+        "name": "lh:runner:auditing",
+        "duration": 69.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7272.02,
+        "name": "lh:audit:is-on-https",
+        "duration": 1.57,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7273.9,
+        "name": "lh:audit:redirects-http",
+        "duration": 0.73,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7274.89,
+        "name": "lh:audit:first-contentful-paint",
+        "duration": 0.73,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7275.77,
+        "name": "lh:audit:largest-contentful-paint",
+        "duration": 0.44,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7276.36,
+        "name": "lh:audit:speed-index",
+        "duration": 0.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7276.74,
+        "name": "lh:audit:screenshot-thumbnails",
+        "duration": 0.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7276.78,
+        "name": "lh:audit:final-screenshot",
+        "duration": 0.03,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7277.02,
+        "name": "lh:audit:total-blocking-time",
+        "duration": 0.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7277.66,
+        "name": "lh:audit:max-potential-fid",
+        "duration": 0.74,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7278.68,
+        "name": "lh:audit:cumulative-layout-shift",
+        "duration": 0.59,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7279.44,
+        "name": "lh:audit:errors-in-console",
+        "duration": 0.45,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7280.05,
+        "name": "lh:audit:server-response-time",
         "duration": 0.4,
         "entryType": "measure"
       },
       {
-        "startTime": 2290.25,
-        "name": "lh:storage:clearDataForOrigin",
-        "duration": 3.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 2293.53,
-        "name": "lh:storage:clearBrowserCaches",
-        "duration": 3.65,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 2297.76,
-        "name": "lh:gather:prepareThrottlingAndNetwork",
-        "duration": 0.75,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 2315.96,
-        "name": "lh:driver:navigate",
-        "duration": 5352.25,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8001.47,
-        "name": "lh:computed:NetworkRecords",
-        "duration": 1.32,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8017.98,
-        "name": "lh:runner:audit",
-        "duration": 48.97,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8018.12,
-        "name": "lh:runner:auditing",
-        "duration": 48.43,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8020.76,
-        "name": "lh:audit:is-on-https",
-        "duration": 0.98,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8021.91,
-        "name": "lh:audit:redirects-http",
-        "duration": 0.34,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8022.41,
-        "name": "lh:audit:first-contentful-paint",
-        "duration": 0.44,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8023.06,
-        "name": "lh:audit:largest-contentful-paint",
-        "duration": 0.3,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8023.45,
-        "name": "lh:audit:speed-index",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8023.67,
-        "name": "lh:audit:screenshot-thumbnails",
-        "duration": 0.02,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8023.7,
-        "name": "lh:audit:final-screenshot",
-        "duration": 0.02,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8023.86,
-        "name": "lh:audit:total-blocking-time",
-        "duration": 0.44,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8024.45,
-        "name": "lh:audit:max-potential-fid",
-        "duration": 0.45,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8025.07,
-        "name": "lh:audit:cumulative-layout-shift",
-        "duration": 0.39,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8025.65,
-        "name": "lh:audit:errors-in-console",
-        "duration": 0.46,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8026.3,
-        "name": "lh:audit:server-response-time",
-        "duration": 0.45,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8026.9,
+        "startTime": 7280.59,
         "name": "lh:audit:interactive",
-        "duration": 0.41,
+        "duration": 0.59,
         "entryType": "measure"
       },
       {
-        "startTime": 8027.45,
+        "startTime": 7281.3,
         "name": "lh:audit:user-timings",
-        "duration": 0.34,
+        "duration": 0.26,
         "entryType": "measure"
       },
       {
-        "startTime": 8027.91,
+        "startTime": 7281.66,
         "name": "lh:audit:redirects",
-        "duration": 0.3,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8028.3,
-        "name": "lh:audit:image-aspect-ratio",
-        "duration": 0.22,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8028.61,
-        "name": "lh:audit:image-size-responsive",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8028.91,
-        "name": "lh:audit:deprecations",
         "duration": 0.25,
         "entryType": "measure"
       },
       {
-        "startTime": 8029.26,
-        "name": "lh:audit:third-party-cookies",
+        "startTime": 7282.05,
+        "name": "lh:audit:image-aspect-ratio",
+        "duration": 0.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7282.5,
+        "name": "lh:audit:image-size-responsive",
+        "duration": 0.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7282.96,
+        "name": "lh:audit:deprecations",
         "duration": 0.31,
         "entryType": "measure"
       },
       {
-        "startTime": 8029.71,
+        "startTime": 7283.5,
+        "name": "lh:audit:third-party-cookies",
+        "duration": 0.66,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7284.39,
         "name": "lh:audit:mainthread-work-breakdown",
-        "duration": 0.38,
+        "duration": 0.37,
         "entryType": "measure"
       },
       {
-        "startTime": 8030.29,
+        "startTime": 7284.92,
         "name": "lh:audit:bootup-time",
-        "duration": 0.24,
+        "duration": 0.32,
         "entryType": "measure"
       },
       {
-        "startTime": 8030.54,
+        "startTime": 7285.25,
         "name": "lh:audit:diagnostics",
-        "duration": 0.01,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 8030.56,
+        "startTime": 7285.27,
         "name": "lh:audit:network-requests",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8030.68,
+        "startTime": 7285.39,
         "name": "lh:audit:network-rtt",
-        "duration": 0.23,
+        "duration": 0.27,
         "entryType": "measure"
       },
       {
-        "startTime": 8030.98,
+        "startTime": 7285.75,
         "name": "lh:audit:network-server-latency",
-        "duration": 0.16,
+        "duration": 0.25,
         "entryType": "measure"
       },
       {
-        "startTime": 8031.16,
+        "startTime": 7286,
         "name": "lh:audit:main-thread-tasks",
-        "duration": 0.01,
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 8031.18,
+        "startTime": 7286.02,
         "name": "lh:audit:metrics",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8031.19,
+        "startTime": 7286.04,
         "name": "lh:audit:resource-summary",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8031.29,
+        "startTime": 7286.23,
         "name": "lh:audit:layout-shifts",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8031.53,
-        "name": "lh:audit:long-tasks",
-        "duration": 0.14,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8031.74,
-        "name": "lh:audit:non-composited-animations",
-        "duration": 0.14,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8031.96,
-        "name": "lh:audit:unsized-images",
-        "duration": 0.24,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8032.28,
-        "name": "lh:audit:valid-source-maps",
-        "duration": 0.25,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8032.63,
-        "name": "lh:audit:csp-xss",
-        "duration": 0.25,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8032.99,
-        "name": "lh:audit:has-hsts",
-        "duration": 0.28,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8033.37,
-        "name": "lh:audit:origin-isolation",
-        "duration": 0.25,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8033.75,
-        "name": "lh:audit:clickjacking-mitigation",
-        "duration": 0.27,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8034.12,
-        "name": "lh:audit:trusted-types-xss",
-        "duration": 0.27,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8034.4,
-        "name": "lh:audit:script-treemap-data",
-        "duration": 0.01,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8034.55,
-        "name": "lh:audit:accesskeys",
-        "duration": 0.42,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8035.09,
-        "name": "lh:audit:aria-allowed-attr",
-        "duration": 0.34,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8035.57,
-        "name": "lh:audit:aria-allowed-role",
         "duration": 0.33,
         "entryType": "measure"
       },
       {
-        "startTime": 8036.04,
-        "name": "lh:audit:aria-command-name",
-        "duration": 0.37,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8036.55,
-        "name": "lh:audit:aria-conditional-attr",
-        "duration": 0.34,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8037.02,
-        "name": "lh:audit:aria-deprecated-role",
-        "duration": 0.38,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8037.54,
-        "name": "lh:audit:aria-dialog-name",
-        "duration": 0.38,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8038.05,
-        "name": "lh:audit:aria-hidden-body",
-        "duration": 0.39,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8038.6,
-        "name": "lh:audit:aria-hidden-focus",
-        "duration": 0.36,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8039.09,
-        "name": "lh:audit:aria-input-field-name",
-        "duration": 0.36,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8039.69,
-        "name": "lh:audit:aria-meter-name",
-        "duration": 0.34,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8040.18,
-        "name": "lh:audit:aria-progressbar-name",
-        "duration": 0.26,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8040.53,
-        "name": "lh:audit:aria-prohibited-attr",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8040.8,
-        "name": "lh:audit:aria-required-attr",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8041.07,
-        "name": "lh:audit:aria-required-children",
-        "duration": 0.23,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8041.37,
-        "name": "lh:audit:aria-required-parent",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8041.64,
-        "name": "lh:audit:aria-roles",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8041.91,
-        "name": "lh:audit:aria-text",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8042.2,
-        "name": "lh:audit:aria-toggle-field-name",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8042.48,
-        "name": "lh:audit:aria-tooltip-name",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8042.75,
-        "name": "lh:audit:aria-treeitem-name",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8043.02,
-        "name": "lh:audit:aria-valid-attr-value",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8043.3,
-        "name": "lh:audit:aria-valid-attr",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8043.57,
-        "name": "lh:audit:button-name",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8043.85,
-        "name": "lh:audit:bypass",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8044.12,
-        "name": "lh:audit:color-contrast",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8044.42,
-        "name": "lh:audit:definition-list",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8044.7,
-        "name": "lh:audit:dlitem",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8044.97,
-        "name": "lh:audit:document-title",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8045.25,
-        "name": "lh:audit:duplicate-id-aria",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8045.51,
-        "name": "lh:audit:empty-heading",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8045.77,
-        "name": "lh:audit:form-field-multiple-labels",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8046.05,
-        "name": "lh:audit:frame-title",
+        "startTime": 7286.66,
+        "name": "lh:audit:long-tasks",
         "duration": 0.25,
         "entryType": "measure"
       },
       {
-        "startTime": 8046.39,
-        "name": "lh:audit:heading-order",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8046.67,
-        "name": "lh:audit:html-has-lang",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8046.95,
-        "name": "lh:audit:html-lang-valid",
-        "duration": 0.24,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8047.27,
-        "name": "lh:audit:html-xml-lang-mismatch",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8047.57,
-        "name": "lh:audit:identical-links-same-purpose",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8047.84,
-        "name": "lh:audit:image-alt",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8048.11,
-        "name": "lh:audit:image-redundant-alt",
+        "startTime": 7287,
+        "name": "lh:audit:non-composited-animations",
         "duration": 0.22,
         "entryType": "measure"
       },
       {
-        "startTime": 8048.4,
-        "name": "lh:audit:input-button-name",
-        "duration": 0.19,
+        "startTime": 7287.37,
+        "name": "lh:audit:unsized-images",
+        "duration": 0.57,
         "entryType": "measure"
       },
       {
-        "startTime": 8048.67,
-        "name": "lh:audit:input-image-alt",
-        "duration": 0.19,
+        "startTime": 7288.14,
+        "name": "lh:audit:valid-source-maps",
+        "duration": 0.42,
         "entryType": "measure"
       },
       {
-        "startTime": 8048.93,
-        "name": "lh:audit:label-content-name-mismatch",
-        "duration": 0.2,
+        "startTime": 7288.74,
+        "name": "lh:audit:csp-xss",
+        "duration": 0.44,
         "entryType": "measure"
       },
       {
-        "startTime": 8049.22,
-        "name": "lh:audit:label",
-        "duration": 0.19,
+        "startTime": 7289.35,
+        "name": "lh:audit:has-hsts",
+        "duration": 0.4,
         "entryType": "measure"
       },
       {
-        "startTime": 8049.48,
-        "name": "lh:audit:landmark-one-main",
-        "duration": 0.18,
+        "startTime": 7289.93,
+        "name": "lh:audit:origin-isolation",
+        "duration": 0.37,
         "entryType": "measure"
       },
       {
-        "startTime": 8049.73,
-        "name": "lh:audit:link-name",
-        "duration": 0.19,
+        "startTime": 7290.46,
+        "name": "lh:audit:clickjacking-mitigation",
+        "duration": 0.49,
         "entryType": "measure"
       },
       {
-        "startTime": 8050,
-        "name": "lh:audit:link-in-text-block",
-        "duration": 0.2,
+        "startTime": 7291.12,
+        "name": "lh:audit:trusted-types-xss",
+        "duration": 0.44,
         "entryType": "measure"
       },
       {
-        "startTime": 8050.28,
-        "name": "lh:audit:list",
-        "duration": 0.21,
+        "startTime": 7291.57,
+        "name": "lh:audit:script-treemap-data",
+        "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 8050.57,
-        "name": "lh:audit:listitem",
-        "duration": 0.2,
+        "startTime": 7291.79,
+        "name": "lh:audit:accesskeys",
+        "duration": 0.5,
         "entryType": "measure"
       },
       {
-        "startTime": 8050.85,
-        "name": "lh:audit:meta-refresh",
-        "duration": 0.19,
+        "startTime": 7292.47,
+        "name": "lh:audit:aria-allowed-attr",
+        "duration": 0.54,
         "entryType": "measure"
       },
       {
-        "startTime": 8051.12,
-        "name": "lh:audit:meta-viewport",
-        "duration": 0.22,
+        "startTime": 7293.21,
+        "name": "lh:audit:aria-allowed-role",
+        "duration": 0.54,
         "entryType": "measure"
       },
       {
-        "startTime": 8051.42,
-        "name": "lh:audit:object-alt",
-        "duration": 0.24,
+        "startTime": 7293.99,
+        "name": "lh:audit:aria-command-name",
+        "duration": 0.57,
         "entryType": "measure"
       },
       {
-        "startTime": 8051.73,
-        "name": "lh:audit:select-name",
-        "duration": 0.19,
+        "startTime": 7294.79,
+        "name": "lh:audit:aria-conditional-attr",
+        "duration": 0.56,
         "entryType": "measure"
       },
       {
-        "startTime": 8052,
-        "name": "lh:audit:skip-link",
-        "duration": 0.2,
+        "startTime": 7295.55,
+        "name": "lh:audit:aria-deprecated-role",
+        "duration": 0.57,
         "entryType": "measure"
       },
       {
-        "startTime": 8052.28,
-        "name": "lh:audit:tabindex",
-        "duration": 0.2,
+        "startTime": 7296.35,
+        "name": "lh:audit:aria-dialog-name",
+        "duration": 0.64,
         "entryType": "measure"
       },
       {
-        "startTime": 8052.55,
-        "name": "lh:audit:table-duplicate-name",
-        "duration": 0.2,
+        "startTime": 7297.2,
+        "name": "lh:audit:aria-hidden-body",
+        "duration": 0.58,
         "entryType": "measure"
       },
       {
-        "startTime": 8052.82,
-        "name": "lh:audit:table-fake-caption",
-        "duration": 0.2,
+        "startTime": 7298,
+        "name": "lh:audit:aria-hidden-focus",
+        "duration": 0.53,
         "entryType": "measure"
       },
       {
-        "startTime": 8053.1,
-        "name": "lh:audit:target-size",
+        "startTime": 7298.66,
+        "name": "lh:audit:aria-input-field-name",
+        "duration": 0.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7299.11,
+        "name": "lh:audit:aria-meter-name",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7299.53,
+        "name": "lh:audit:aria-progressbar-name",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7299.96,
+        "name": "lh:audit:aria-prohibited-attr",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7300.36,
+        "name": "lh:audit:aria-required-attr",
         "duration": 0.28,
         "entryType": "measure"
       },
       {
-        "startTime": 8053.52,
-        "name": "lh:audit:td-has-header",
+        "startTime": 7300.75,
+        "name": "lh:audit:aria-required-children",
+        "duration": 0.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7301.18,
+        "name": "lh:audit:aria-required-parent",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7301.6,
+        "name": "lh:audit:aria-roles",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7302.02,
+        "name": "lh:audit:aria-text",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7302.44,
+        "name": "lh:audit:aria-toggle-field-name",
+        "duration": 0.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7302.98,
+        "name": "lh:audit:aria-tooltip-name",
+        "duration": 0.51,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7303.69,
+        "name": "lh:audit:aria-treeitem-name",
+        "duration": 0.45,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7304.29,
+        "name": "lh:audit:aria-valid-attr-value",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7304.74,
+        "name": "lh:audit:aria-valid-attr",
+        "duration": 0.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7305.18,
+        "name": "lh:audit:button-name",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7305.59,
+        "name": "lh:audit:bypass",
+        "duration": 0.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7306.02,
+        "name": "lh:audit:color-contrast",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7306.46,
+        "name": "lh:audit:definition-list",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7306.9,
+        "name": "lh:audit:dlitem",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7307.3,
+        "name": "lh:audit:document-title",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7307.7,
+        "name": "lh:audit:duplicate-id-aria",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7308.1,
+        "name": "lh:audit:empty-heading",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7308.51,
+        "name": "lh:audit:form-field-multiple-labels",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7308.93,
+        "name": "lh:audit:frame-title",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7309.35,
+        "name": "lh:audit:heading-order",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7309.77,
+        "name": "lh:audit:html-has-lang",
+        "duration": 0.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7310.21,
+        "name": "lh:audit:html-lang-valid",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7310.63,
+        "name": "lh:audit:html-xml-lang-mismatch",
+        "duration": 0.32,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7311.06,
+        "name": "lh:audit:identical-links-same-purpose",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7311.48,
+        "name": "lh:audit:image-alt",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7311.89,
+        "name": "lh:audit:image-redundant-alt",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7312.3,
+        "name": "lh:audit:input-button-name",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7312.69,
+        "name": "lh:audit:input-image-alt",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7313.11,
+        "name": "lh:audit:label-content-name-mismatch",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7313.5,
+        "name": "lh:audit:label",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7313.9,
+        "name": "lh:audit:landmark-one-main",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7314.29,
+        "name": "lh:audit:link-name",
+        "duration": 0.37,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7314.77,
+        "name": "lh:audit:link-in-text-block",
         "duration": 0.35,
         "entryType": "measure"
       },
       {
-        "startTime": 8053.96,
+        "startTime": 7315.24,
+        "name": "lh:audit:list",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7315.64,
+        "name": "lh:audit:listitem",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7316.06,
+        "name": "lh:audit:meta-refresh",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7316.47,
+        "name": "lh:audit:meta-viewport",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7316.89,
+        "name": "lh:audit:object-alt",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7317.29,
+        "name": "lh:audit:select-name",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7317.67,
+        "name": "lh:audit:skip-link",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7318.07,
+        "name": "lh:audit:tabindex",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7318.47,
+        "name": "lh:audit:table-duplicate-name",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7318.9,
+        "name": "lh:audit:table-fake-caption",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7319.31,
+        "name": "lh:audit:target-size",
+        "duration": 0.43,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7319.97,
+        "name": "lh:audit:td-has-header",
+        "duration": 0.49,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7320.65,
         "name": "lh:audit:td-headers-attr",
-        "duration": 0.23,
+        "duration": 0.38,
         "entryType": "measure"
       },
       {
-        "startTime": 8054.27,
+        "startTime": 7321.15,
         "name": "lh:audit:th-has-data-cells",
-        "duration": 0.2,
+        "duration": 0.33,
         "entryType": "measure"
       },
       {
-        "startTime": 8054.55,
+        "startTime": 7321.6,
         "name": "lh:audit:valid-lang",
-        "duration": 0.21,
+        "duration": 0.32,
         "entryType": "measure"
       },
       {
-        "startTime": 8054.85,
+        "startTime": 7322.03,
         "name": "lh:audit:video-caption",
-        "duration": 0.2,
+        "duration": 0.29,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.06,
+        "startTime": 7322.34,
         "name": "lh:audit:custom-controls-labels",
         "duration": 0.02,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.08,
+        "startTime": 7322.36,
         "name": "lh:audit:custom-controls-roles",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.09,
+        "startTime": 7322.38,
         "name": "lh:audit:focus-traps",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.1,
+        "startTime": 7322.39,
         "name": "lh:audit:focusable-controls",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.11,
+        "startTime": 7322.41,
         "name": "lh:audit:interactive-element-affordance",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.12,
+        "startTime": 7322.42,
         "name": "lh:audit:logical-tab-order",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.14,
+        "startTime": 7322.44,
         "name": "lh:audit:managed-focus",
-        "duration": 0.02,
+        "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.16,
+        "startTime": 7322.45,
         "name": "lh:audit:offscreen-content-hidden",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.17,
+        "startTime": 7322.47,
         "name": "lh:audit:use-landmarks",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.18,
+        "startTime": 7322.48,
         "name": "lh:audit:visual-order-follows-dom",
         "duration": 0.01,
         "entryType": "measure"
       },
       {
-        "startTime": 8055.28,
+        "startTime": 7322.61,
         "name": "lh:audit:autocomplete-valid",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8055.57,
-        "name": "lh:audit:presentation-role-conflict",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8055.85,
-        "name": "lh:audit:svg-img-alt",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8056.11,
-        "name": "lh:audit:total-byte-weight",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8056.36,
-        "name": "lh:audit:unminified-css",
-        "duration": 0.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8056.54,
-        "name": "lh:audit:unminified-javascript",
-        "duration": 0.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8056.73,
-        "name": "lh:audit:unused-css-rules",
-        "duration": 0.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8056.91,
-        "name": "lh:audit:unused-javascript",
-        "duration": 0.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8057.12,
-        "name": "lh:audit:doctype",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8057.4,
-        "name": "lh:audit:charset",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8057.67,
-        "name": "lh:audit:geolocation-on-start",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8057.95,
-        "name": "lh:audit:inspector-issues",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8058.22,
-        "name": "lh:audit:js-libraries",
-        "duration": 0.13,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8058.42,
-        "name": "lh:audit:notification-on-start",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8058.69,
-        "name": "lh:audit:paste-preventing-inputs",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8058.98,
-        "name": "lh:audit:baseline",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8059.24,
-        "name": "lh:audit:meta-description",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8059.51,
-        "name": "lh:audit:http-status-code",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8059.77,
-        "name": "lh:audit:link-text",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8060.03,
-        "name": "lh:audit:crawlable-anchors",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8060.31,
-        "name": "lh:audit:is-crawlable",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8060.59,
-        "name": "lh:audit:robots-txt",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8060.85,
-        "name": "lh:audit:hreflang",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8061.11,
-        "name": "lh:audit:canonical",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8061.37,
-        "name": "lh:audit:structured-data",
-        "duration": 0.17,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8061.62,
-        "name": "lh:audit:bf-cache",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8061.89,
-        "name": "lh:audit:cache-insight",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8062.16,
-        "name": "lh:audit:cls-culprits-insight",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8062.42,
-        "name": "lh:audit:document-latency-insight",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8062.68,
-        "name": "lh:audit:dom-size-insight",
-        "duration": 0.24,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8062.99,
-        "name": "lh:audit:duplicated-javascript-insight",
-        "duration": 0.21,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8063.28,
-        "name": "lh:audit:font-display-insight",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8063.55,
-        "name": "lh:audit:forced-reflow-insight",
-        "duration": 0.23,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8063.85,
-        "name": "lh:audit:image-delivery-insight",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8064.12,
-        "name": "lh:audit:inp-breakdown-insight",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8064.39,
-        "name": "lh:audit:lcp-breakdown-insight",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8064.64,
-        "name": "lh:audit:lcp-discovery-insight",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8064.9,
-        "name": "lh:audit:legacy-javascript-insight",
-        "duration": 0.2,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8065.19,
-        "name": "lh:audit:modern-http-insight",
-        "duration": 0.18,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8065.44,
-        "name": "lh:audit:network-dependency-tree-insight",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8065.7,
-        "name": "lh:audit:render-blocking-insight",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8065.96,
-        "name": "lh:audit:third-parties-insight",
-        "duration": 0.19,
-        "entryType": "measure"
-      },
-      {
-        "startTime": 8066.23,
-        "name": "lh:audit:viewport-insight",
         "duration": 0.29,
         "entryType": "measure"
       },
       {
-        "startTime": 8066.56,
+        "startTime": 7323.02,
+        "name": "lh:audit:presentation-role-conflict",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7323.43,
+        "name": "lh:audit:svg-img-alt",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7323.83,
+        "name": "lh:audit:total-byte-weight",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7324.2,
+        "name": "lh:audit:unminified-css",
+        "duration": 0.19,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7324.47,
+        "name": "lh:audit:unminified-javascript",
+        "duration": 0.19,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7324.74,
+        "name": "lh:audit:unused-css-rules",
+        "duration": 0.21,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7325.03,
+        "name": "lh:audit:unused-javascript",
+        "duration": 0.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7325.34,
+        "name": "lh:audit:doctype",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7325.73,
+        "name": "lh:audit:charset",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7326.14,
+        "name": "lh:audit:geolocation-on-start",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7326.56,
+        "name": "lh:audit:inspector-issues",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7326.95,
+        "name": "lh:audit:js-libraries",
+        "duration": 0.2,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7327.26,
+        "name": "lh:audit:notification-on-start",
+        "duration": 0.34,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7327.73,
+        "name": "lh:audit:paste-preventing-inputs",
+        "duration": 0.35,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7328.2,
+        "name": "lh:audit:baseline",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7328.59,
+        "name": "lh:audit:meta-description",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7329.01,
+        "name": "lh:audit:http-status-code",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7329.39,
+        "name": "lh:audit:link-text",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7329.78,
+        "name": "lh:audit:crawlable-anchors",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7330.19,
+        "name": "lh:audit:is-crawlable",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7330.59,
+        "name": "lh:audit:robots-txt",
+        "duration": 0.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7331.04,
+        "name": "lh:audit:hreflang",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7331.44,
+        "name": "lh:audit:canonical",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7331.8,
+        "name": "lh:audit:structured-data",
+        "duration": 0.22,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7332.14,
+        "name": "lh:audit:bf-cache",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7332.54,
+        "name": "lh:audit:cache-insight",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7332.93,
+        "name": "lh:audit:cls-culprits-insight",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7333.33,
+        "name": "lh:audit:document-latency-insight",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7333.71,
+        "name": "lh:audit:dom-size-insight",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7334.11,
+        "name": "lh:audit:duplicated-javascript-insight",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7334.49,
+        "name": "lh:audit:font-display-insight",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7334.9,
+        "name": "lh:audit:forced-reflow-insight",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7335.3,
+        "name": "lh:audit:image-delivery-insight",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7335.68,
+        "name": "lh:audit:inp-breakdown-insight",
+        "duration": 0.27,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7336.06,
+        "name": "lh:audit:lcp-breakdown-insight",
+        "duration": 0.44,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7336.7,
+        "name": "lh:audit:lcp-discovery-insight",
+        "duration": 0.4,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7337.31,
+        "name": "lh:audit:legacy-javascript-insight",
+        "duration": 0.36,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7337.78,
+        "name": "lh:audit:modern-http-insight",
+        "duration": 0.33,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7338.23,
+        "name": "lh:audit:network-dependency-tree-insight",
+        "duration": 0.29,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7338.63,
+        "name": "lh:audit:render-blocking-insight",
+        "duration": 0.3,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7339.04,
+        "name": "lh:audit:third-parties-insight",
+        "duration": 0.28,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7339.42,
+        "name": "lh:audit:viewport-insight",
+        "duration": 0.31,
+        "entryType": "measure"
+      },
+      {
+        "startTime": 7339.77,
         "name": "lh:runner:generate",
-        "duration": 0.39,
+        "duration": 0.44,
         "entryType": "measure"
       }
     ],
-    "total": 6862.150000000001
+    "total": 5923.03
   },
   "i18n": {
     "rendererFormattedStrings": {

@@ -1,13 +1,13 @@
 # Kırşehir Manşet Lighthouse
 
 Site: https://kirsehirmanset.com/
-Tarih: 2026-12-11T22:07:18.085Z
+Tarih: 2026-12-12T20:54:12.819Z
 Taranan URL: 10
 Başarılı test: 2
 Hata: 18
 
-MOBILE | https://kirsehirmanset.com/ | Performance: 37 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 8.4 s | CLS: 0.045 | TBT: 1,870 ms | FCP: 4.2 s | TTFB: Root document took 400 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/ | Performance: 73 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 3.1 s | CLS: 0.013 | TBT: 0 ms | FCP: 1.8 s | TTFB: Root document took 380 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/ | Performance: 66 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 26.1 s | CLS: 0.041 | TBT: 200 ms | FCP: 2.4 s | TTFB: Root document took 430 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/ | Performance: 70 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 5.1 s | CLS: 0.012 | TBT: 0 ms | FCP: 1.3 s | TTFB: Root document took 450 ms | LCP Element: 
 
 ## Hatalar
 mobile | https://kirsehirmanset.com/haber/bilincsiz-tuketilen-bitki-caylari-organ-hasarina-neden-olabilir-hangi-bitkilere-dikkat-311e0 | Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/bilincsiz-tuketilen-bitki-caylari-organ-hasarina-neden-olabilir-hangi-bitkilere-dikkat-311e0 --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/02-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo
