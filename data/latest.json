@@ -1,7 +1,7 @@
 {
   "version": 5,
   "site": "https://kirsehirmanset.com/",
-  "generatedAt": "2026-12-18T11:30:17.547Z",
+  "generatedAt": "2026-12-19T10:55:06.798Z",
   "maxUrls": 10,
   "urlsAudited": [
     "https://kirsehirmanset.com/",
@@ -20,32 +20,44 @@
       "url": "https://kirsehirmanset.com/",
       "mode": "mobile",
       "lighthouseVersion": "13.4.1",
-      "fetchedAt": "2026-12-18T11:26:07.630Z",
+      "fetchedAt": "2026-12-19T10:51:28.364Z",
       "finalUrl": "https://kirsehirmanset.com/",
       "scores": {
-        "performance": 46,
+        "performance": 38,
         "accessibility": 90,
         "bestPractices": 73,
         "seo": 100
       },
       "metrics": {
-        "fcp": 3670.022,
-        "lcp": 5417.1410000000005,
-        "cls": 0.002372017029139602,
-        "tbt": 1245,
-        "speedIndex": 4599.204608813752,
-        "ttfb": 326
+        "fcp": 2309.9709999999995,
+        "lcp": 7779.9710000000005,
+        "cls": 0.002709525638592377,
+        "tbt": 4543,
+        "speedIndex": 6004.397721035961,
+        "ttfb": 493
       },
       "displayMetrics": {
-        "fcp": "3.7 s",
-        "lcp": "5.4 s",
-        "cls": "0.002",
-        "tbt": "1,250 ms",
-        "speedIndex": "4.6 s",
-        "ttfb": "Root document took 330 ms"
+        "fcp": "2.3 s",
+        "lcp": "7.8 s",
+        "cls": "0.003",
+        "tbt": "4,540 ms",
+        "speedIndex": "6.0 s",
+        "ttfb": "Root document took 490 ms"
       },
       "lcpElement": "",
       "failedAudits": [
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0,
+          "displayValue": "4,540 ms"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0,
+          "displayValue": "1,020 ms"
+        },
         {
           "id": "errors-in-console",
           "title": "Browser errors were logged to the console",
@@ -62,13 +74,13 @@
           "id": "mainthread-work-breakdown",
           "title": "Minimize main-thread work",
           "score": 0,
-          "displayValue": "6.5 s"
+          "displayValue": "10.1 s"
         },
         {
           "id": "bootup-time",
           "title": "Reduce JavaScript execution time",
           "score": 0,
-          "displayValue": "1.7 s"
+          "displayValue": "2.5 s"
         },
         {
           "id": "color-contrast",
@@ -87,12 +99,6 @@
           "title": "Touch targets do not have sufficient size or spacing.",
           "score": 0,
           "displayValue": ""
-        },
-        {
-          "id": "unminified-css",
-          "title": "Minify CSS",
-          "score": 0,
-          "displayValue": "Est savings of 4 KiB"
         },
         {
           "id": "unused-css-rules",
@@ -122,19 +128,19 @@
           "id": "font-display-insight",
           "title": "Font display",
           "score": 0,
-          "displayValue": "Est savings of 30 ms"
-        },
-        {
-          "id": "forced-reflow-insight",
-          "title": "Forced reflow",
-          "score": 0,
-          "displayValue": ""
+          "displayValue": "Est savings of 40 ms"
         },
         {
           "id": "image-delivery-insight",
           "title": "Improve image delivery",
           "score": 0,
-          "displayValue": "Est savings of 1,182 KiB"
+          "displayValue": "Est savings of 1,078 KiB"
+        },
+        {
+          "id": "lcp-breakdown-insight",
+          "title": "LCP breakdown",
+          "score": 0,
+          "displayValue": ""
         },
         {
           "id": "lcp-discovery-insight",
@@ -149,22 +155,16 @@
           "displayValue": ""
         },
         {
-          "id": "render-blocking-insight",
-          "title": "Render-blocking requests",
-          "score": 0,
-          "displayValue": "Est savings of 2,400 ms"
-        },
-        {
-          "id": "max-potential-fid",
-          "title": "Max Potential First Input Delay",
-          "score": 0.02,
-          "displayValue": "700 ms"
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.03,
+          "displayValue": "7.8 s"
         },
         {
           "id": "interactive",
           "title": "Time to Interactive",
-          "score": 0.11,
-          "displayValue": "13.6 s"
+          "score": 0.09,
+          "displayValue": "14.3 s"
         }
       ]
     },
@@ -172,29 +172,29 @@
       "url": "https://kirsehirmanset.com/",
       "mode": "desktop",
       "lighthouseVersion": "13.4.1",
-      "fetchedAt": "2026-12-18T11:26:25.488Z",
+      "fetchedAt": "2026-12-19T10:51:47.361Z",
       "finalUrl": "https://kirsehirmanset.com/",
       "scores": {
-        "performance": 71,
+        "performance": 74,
         "accessibility": 94,
         "bestPractices": 73,
         "seo": 100
       },
       "metrics": {
-        "fcp": 2201.621,
-        "lcp": 2938.2660000000005,
-        "cls": 0.005156039896638883,
-        "tbt": 16,
-        "speedIndex": 2201.621,
-        "ttfb": 303
+        "fcp": 1507.3180000000002,
+        "lcp": 3375.731500000001,
+        "cls": 0.006193248085482437,
+        "tbt": 7.000000000000227,
+        "speedIndex": 1731.684869145109,
+        "ttfb": 316
       },
       "displayMetrics": {
-        "fcp": "2.2 s",
-        "lcp": "2.9 s",
-        "cls": "0.005",
-        "tbt": "20 ms",
-        "speedIndex": "2.2 s",
-        "ttfb": "Root document took 300 ms"
+        "fcp": "1.5 s",
+        "lcp": "3.4 s",
+        "cls": "0.006",
+        "tbt": "10 ms",
+        "speedIndex": "1.7 s",
+        "ttfb": "Root document took 320 ms"
       },
       "lcpElement": "",
       "failedAudits": [
@@ -232,7 +232,7 @@
           "id": "unused-javascript",
           "title": "Reduce unused JavaScript",
           "score": 0,
-          "displayValue": "Est savings of 261 KiB"
+          "displayValue": "Est savings of 138 KiB"
         },
         {
           "id": "inspector-issues",
@@ -247,10 +247,16 @@
           "displayValue": "1 failure reason"
         },
         {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0,
+          "displayValue": "Est savings of 23 KiB"
+        },
+        {
           "id": "font-display-insight",
           "title": "Font display",
           "score": 0,
-          "displayValue": "Est savings of 50 ms"
+          "displayValue": "Est savings of 40 ms"
         },
         {
           "id": "forced-reflow-insight",
@@ -262,7 +268,7 @@
           "id": "image-delivery-insight",
           "title": "Improve image delivery",
           "score": 0,
-          "displayValue": "Est savings of 3,594 KiB"
+          "displayValue": "Est savings of 5,752 KiB"
         },
         {
           "id": "lcp-discovery-insight",
@@ -280,19 +286,13 @@
           "id": "render-blocking-insight",
           "title": "Render-blocking requests",
           "score": 0,
-          "displayValue": "Est savings of 750 ms"
-        },
-        {
-          "id": "first-contentful-paint",
-          "title": "First Contentful Paint",
-          "score": 0.22,
-          "displayValue": "2.2 s"
+          "displayValue": "Est savings of 710 ms"
         },
         {
           "id": "largest-contentful-paint",
           "title": "Largest Contentful Paint",
-          "score": 0.35,
-          "displayValue": "2.9 s"
+          "score": 0.26,
+          "displayValue": "3.4 s"
         },
         {
           "id": "unsized-images",
@@ -304,7 +304,7 @@
           "id": "total-byte-weight",
           "title": "Avoid enormous network payloads",
           "score": 0.5,
-          "displayValue": "Total size was 8,215 KiB"
+          "displayValue": "Total size was 9,163 KiB"
         },
         {
           "id": "unminified-css",
@@ -313,10 +313,10 @@
           "displayValue": "Est savings of 4 KiB"
         },
         {
-          "id": "cache-insight",
-          "title": "Use efficient cache lifetimes",
-          "score": 0.5,
-          "displayValue": "Est savings of 23 KiB"
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.55,
+          "displayValue": "1.5 s"
         }
       ]
     }

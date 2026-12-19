@@ -1,13 +1,13 @@
 # Kırşehir Manşet Lighthouse
 
 Site: https://kirsehirmanset.com/
-Tarih: 2026-12-18T11:30:17.547Z
+Tarih: 2026-12-19T10:55:06.798Z
 Taranan URL: 10
 Başarılı test: 2
 Hata: 18
 
-MOBILE | https://kirsehirmanset.com/ | Performance: 46 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 5.4 s | CLS: 0.002 | TBT: 1,250 ms | FCP: 3.7 s | TTFB: Root document took 330 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/ | Performance: 71 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.9 s | CLS: 0.005 | TBT: 20 ms | FCP: 2.2 s | TTFB: Root document took 300 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/ | Performance: 38 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 7.8 s | CLS: 0.003 | TBT: 4,540 ms | FCP: 2.3 s | TTFB: Root document took 490 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/ | Performance: 74 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 3.4 s | CLS: 0.006 | TBT: 10 ms | FCP: 1.5 s | TTFB: Root document took 320 ms | LCP Element: 
 
 ## Hatalar
 mobile | https://kirsehirmanset.com/haber/metanin-20-milyona-kadar-kitabi-tarama-plani-mahkeme-belgelerinde-ortaya-cikti-09413 | Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/metanin-20-milyona-kadar-kitabi-tarama-plani-mahkeme-belgelerinde-ortaya-cikti-09413 --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/02-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo
