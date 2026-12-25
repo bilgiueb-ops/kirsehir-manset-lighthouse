@@ -1,28 +1,12 @@
 # Kırşehir Manşet Lighthouse
 
 Site: https://kirsehirmanset.com/
-Tarih: 2026-12-24T12:39:39.307Z
-Taranan URL: 10
-Başarılı test: 20
-Hata: 0
+Tarih: 2026-12-25T12:26:52.081Z
+Taranan URL: 1
+Başarılı test: 0
+Hata: 2
 
-MOBILE | https://kirsehirmanset.com/ | Performance: 51 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 10.6 s | CLS: 0.041 | TBT: 780 ms | FCP: 2.3 s | TTFB: Root document took 440 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/ | Performance: 73 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 3.0 s | CLS: 0.005 | TBT: 0 ms | FCP: 1.9 s | TTFB: Root document took 370 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/tarim-ve-orman-bakanligi-listesinde-36-urun-evdeki-testler-yaniltiyor-0832c | Performance: 87 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.1 s | CLS: 0.013 | TBT: 90 ms | FCP: 2.8 s | TTFB: Root document took 200 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/tarim-ve-orman-bakanligi-listesinde-36-urun-evdeki-testler-yaniltiyor-0832c | Performance: 78 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.7 s | CLS: 0.071 | TBT: 0 ms | FCP: 1.4 s | TTFB: Root document took 360 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/necmettin-erkan-mujdeledi-kirsehire-7-uzman-ve-4-pratisyen-hekim-atandi-3dcff | Performance: 92 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.6 s | CLS: 0.013 | TBT: 80 ms | FCP: 2.3 s | TTFB: Root document took 400 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/necmettin-erkan-mujdeledi-kirsehire-7-uzman-ve-4-pratisyen-hekim-atandi-3dcff | Performance: 76 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.9 s | CLS: 0.125 | TBT: 0 ms | FCP: 1.1 s | TTFB: Root document took 370 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/rusyadan-nukleer-savas-iddiasi-volodin-fransa-ve-ingiltereyi-sucladi-a9c41 | Performance: 86 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.1 s | CLS: 0.013 | TBT: 80 ms | FCP: 2.8 s | TTFB: Root document took 350 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/rusyadan-nukleer-savas-iddiasi-volodin-fransa-ve-ingiltereyi-sucladi-a9c41 | Performance: 76 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.8 s | CLS: 0.078 | TBT: 0 ms | FCP: 1.6 s | TTFB: Root document took 230 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/resmi-gazetede-yayimlandi-gurultucu-komsuya-17-bin-700-lira-ce2d5 | Performance: 92 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.6 s | CLS: 0.015 | TBT: 80 ms | FCP: 2.3 s | TTFB: Root document took 470 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/resmi-gazetede-yayimlandi-gurultucu-komsuya-17-bin-700-lira-ce2d5 | Performance: 84 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.1 s | CLS: 0.061 | TBT: 0 ms | FCP: 1.3 s | TTFB: Root document took 390 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/emekliye-refah-artisinda-gozler-bakan-simsekli-toplantida-33be2 | Performance: 86 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.2 s | CLS: 0.015 | TBT: 70 ms | FCP: 2.9 s | TTFB: Root document took 370 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/emekliye-refah-artisinda-gozler-bakan-simsekli-toplantida-33be2 | Performance: 82 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.1 s | CLS: 0.085 | TBT: 0 ms | FCP: 1.4 s | TTFB: Root document took 390 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/meb-takvimi-acikladi-uzman-ogretmenlik-basvurusu-30-aralikta-e30e9 | Performance: 93 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.3 s | CLS: 0.015 | TBT: 60 ms | FCP: 2.3 s | TTFB: Root document took 530 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/meb-takvimi-acikladi-uzman-ogretmenlik-basvurusu-30-aralikta-e30e9 | Performance: 89 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 1.8 s | CLS: 0.079 | TBT: 0 ms | FCP: 0.8 s | TTFB: Root document took 410 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/kademeli-emeklilik-icin-tbmmye-yeni-teklif-henuz-yasalasmadi-3167e | Performance: 93 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.3 s | CLS: 0.013 | TBT: 60 ms | FCP: 2.3 s | TTFB: Root document took 480 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/kademeli-emeklilik-icin-tbmmye-yeni-teklif-henuz-yasalasmadi-3167e | Performance: 87 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.0 s | CLS: 0.08 | TBT: 0 ms | FCP: 0.9 s | TTFB: Root document took 490 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/kirsehirde-sehit-aileleri-sevgi-evleri-cocuklari-icin-ordu-b2d71 | Performance: 93 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.5 s | CLS: 0.015 | TBT: 70 ms | FCP: 2.3 s | TTFB: Root document took 210 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/kirsehirde-sehit-aileleri-sevgi-evleri-cocuklari-icin-ordu-b2d71 | Performance: 79 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.7 s | CLS: 0.067 | TBT: 0 ms | FCP: 1.4 s | TTFB: Root document took 220 ms | LCP Element: 
-MOBILE | https://kirsehirmanset.com/haber/mucurdan-savunma-sanayine-sintila-teknoloji-finale-kaldi-b57db | Performance: 87 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.1 s | CLS: 0.015 | TBT: 70 ms | FCP: 2.9 s | TTFB: Root document took 220 ms | LCP Element: 
-DESKTOP | https://kirsehirmanset.com/haber/mucurdan-savunma-sanayine-sintila-teknoloji-finale-kaldi-b57db | Performance: 88 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 1.9 s | CLS: 0.075 | TBT: 0 ms | FCP: 0.9 s | TTFB: Root document took 220 ms | LCP Element: 
+
+## Hatalar
+mobile | https://kirsehirmanset.com/ | Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/ --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/01-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo
+desktop | https://kirsehirmanset.com/ | Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/ --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/01-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop
