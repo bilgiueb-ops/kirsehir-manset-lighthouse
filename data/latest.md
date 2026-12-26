@@ -1,12 +1,28 @@
 # Kırşehir Manşet Lighthouse
 
 Site: https://kirsehirmanset.com/
-Tarih: 2026-12-25T12:26:52.081Z
-Taranan URL: 1
-Başarılı test: 0
-Hata: 2
+Tarih: 2026-12-26T11:50:45.555Z
+Taranan URL: 10
+Başarılı test: 20
+Hata: 0
 
-
-## Hatalar
-mobile | https://kirsehirmanset.com/ | Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/ --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/01-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo
-desktop | https://kirsehirmanset.com/ | Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/ --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/01-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop
+MOBILE | https://kirsehirmanset.com/ | Performance: 49 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 9.9 s | CLS: 0.106 | TBT: 600 ms | FCP: 3.1 s | TTFB: Root document took 530 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/ | Performance: 82 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.4 s | CLS: 0.005 | TBT: 0 ms | FCP: 1.3 s | TTFB: Root document took 500 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/s-400lerde-devir-sureci-basladi-msbden-f-35-mesaji-28b19 | Performance: 92 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.5 s | CLS: 0.015 | TBT: 150 ms | FCP: 2.2 s | TTFB: Root document took 230 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/s-400lerde-devir-sureci-basladi-msbden-f-35-mesaji-28b19 | Performance: 76 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.8 s | CLS: 0.082 | TBT: 0 ms | FCP: 1.6 s | TTFB: Root document took 240 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/elektrik-ve-dogal-gaz-yatirimlari-icin-genelge-gecikme-olmayacak-8aa7a | Performance: 91 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.7 s | CLS: 0.015 | TBT: 160 ms | FCP: 2.3 s | TTFB: Root document took 240 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/elektrik-ve-dogal-gaz-yatirimlari-icin-genelge-gecikme-olmayacak-8aa7a | Performance: 88 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 1.8 s | CLS: 0.069 | TBT: 0 ms | FCP: 1.1 s | TTFB: Root document took 200 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/e-ruhsat-geliyor-yapi-ruhsatinda-imza-ve-onay-1-gune-inecek-75987 | Performance: 91 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.7 s | CLS: 0.015 | TBT: 140 ms | FCP: 2.4 s | TTFB: Root document took 220 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/e-ruhsat-geliyor-yapi-ruhsatinda-imza-ve-onay-1-gune-inecek-75987 | Performance: 87 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 1.9 s | CLS: 0.071 | TBT: 0 ms | FCP: 1.1 s | TTFB: Root document took 360 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/mill-egitim-akademisi-sozlu-sinav-adaylari-aciklandi-tarih-4-14-ocak-10117 | Performance: 78 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.8 s | CLS: 0.013 | TBT: 150 ms | FCP: 3.7 s | TTFB: Root document took 220 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/mill-egitim-akademisi-sozlu-sinav-adaylari-aciklandi-tarih-4-14-ocak-10117 | Performance: 74 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 3.1 s | CLS: 0.085 | TBT: 0 ms | FCP: 1.6 s | TTFB: Root document took 340 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/tuketici-hakem-heyeti-basvuru-siniri-2027de-237-bin-lira-oldu-14c75 | Performance: 92 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.4 s | CLS: 0.015 | TBT: 160 ms | FCP: 2.2 s | TTFB: Root document took 210 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/tuketici-hakem-heyeti-basvuru-siniri-2027de-237-bin-lira-oldu-14c75 | Performance: 88 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 1.9 s | CLS: 0.072 | TBT: 0 ms | FCP: 1.0 s | TTFB: Root document took 210 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/kuresel-piyasalar-noel-tatilinde-bist-100-yuzde-132-yukselisle-kapatti-22346 | Performance: 77 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.8 s | CLS: 0.013 | TBT: 130 ms | FCP: 3.7 s | TTFB: Root document took 210 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/kuresel-piyasalar-noel-tatilinde-bist-100-yuzde-132-yukselisle-kapatti-22346 | Performance: 74 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 3.1 s | CLS: 0.077 | TBT: 0 ms | FCP: 1.5 s | TTFB: Root document took 410 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/kirsehirde-sehit-aileleri-sevgi-evlerindeki-cocuklar-icin-ilmek-ilmek-ordu-9cff6 | Performance: 90 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.6 s | CLS: 0.013 | TBT: 160 ms | FCP: 2.5 s | TTFB: Root document took 220 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/kirsehirde-sehit-aileleri-sevgi-evlerindeki-cocuklar-icin-ilmek-ilmek-ordu-9cff6 | Performance: 77 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 2.4 s | CLS: 0.104 | TBT: 0 ms | FCP: 1.6 s | TTFB: Root document took 220 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/kirsehirde-bilardo-sampiyonasi-etap-uymazin-genel-klasman-karakurtun-a23b6 | Performance: 91 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 2.5 s | CLS: 0.013 | TBT: 170 ms | FCP: 2.1 s | TTFB: Root document took 220 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/kirsehirde-bilardo-sampiyonasi-etap-uymazin-genel-klasman-karakurtun-a23b6 | Performance: 67 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 4.7 s | CLS: 0.103 | TBT: 0 ms | FCP: 1.7 s | TTFB: Root document took 210 ms | LCP Element: 
+MOBILE | https://kirsehirmanset.com/haber/kirsehirde-kaymakam-atamasi-kamana-yeni-isim-mucurda-resmiyet-33d31 | Performance: 84 | SEO: 100 | Accessibility: 90 | Best Practices: 73 | LCP: 3.2 s | CLS: 0.015 | TBT: 170 ms | FCP: 2.9 s | TTFB: Root document took 210 ms | LCP Element: 
+DESKTOP | https://kirsehirmanset.com/haber/kirsehirde-kaymakam-atamasi-kamana-yeni-isim-mucurda-resmiyet-33d31 | Performance: 74 | SEO: 100 | Accessibility: 94 | Best Practices: 73 | LCP: 3.2 s | CLS: 0.071 | TBT: 0 ms | FCP: 1.6 s | TTFB: Root document took 210 ms | LCP Element: 
