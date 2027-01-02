@@ -1,22 +1,416 @@
 {
   "version": 5,
   "site": "https://kirsehirmanset.com/",
-  "generatedAt": "2027-01-01T13:51:31.898Z",
+  "generatedAt": "2027-01-02T12:24:52.269Z",
   "maxUrls": 10,
   "urlsAudited": [
-    "https://kirsehirmanset.com/"
+    "https://kirsehirmanset.com/",
+    "https://kirsehirmanset.com/haber/2027-resmi-tatil-takvimi-hangi-tatil-hangi-gune-denk-geliyor-hafta-sonuyla-birlesen-tatiller-ve-kopru-gunleri",
+    "https://kirsehirmanset.com/haber/elektrik-piyasasinda-tavan-fiyat-7-bin-500-tlye-yukseltildi",
+    "https://kirsehirmanset.com/haber/ara-geri-agirma-kurallari-degisti-retici-nereye-basvuracak-hangi-belgeler-istenecek-eksik-basvuruya-ne-olacak",
+    "https://kirsehirmanset.com/haber/memurlarin-2027-yili-yurt-disi-harcirahlari-belli-oldu-dunya-gazetesi",
+    "https://kirsehirmanset.com/haber/gumrukte-30-euro-duzenlemesi-kimleri-kapsiyor-dunya-gazetesi",
+    "https://kirsehirmanset.com/haber/cep-telefonu-otomobil-ve-gidada-2027-gumruk-tarife-cetveli-yayimlandi",
+    "https://kirsehirmanset.com/haber/2027-tarim-kredileri-yeni-limitler-ve-faiz-indirim-oranlari",
+    "https://kirsehirmanset.com/haber/kira-artis-orani-ocak-2027-son-durum-ocak-ayi-kira-artis-orani-ne-zaman-belli-olacak-ocak-ayi-kira-artisi-yuzde-kac-olacak",
+    "https://kirsehirmanset.com/haber/yilbasi-gecesi-kar-surprizi-var-mi-meteoroloji-5-gunluk-haritayi-yayinladi-istanbul-izmir-ve-ankarada-hava-durumu-nasil"
   ],
-  "results": [],
-  "errors": [
+  "results": [
     {
       "url": "https://kirsehirmanset.com/",
       "mode": "mobile",
-      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/ --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/01-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+      "lighthouseVersion": "13.4.1",
+      "fetchedAt": "2027-01-02T12:22:00.530Z",
+      "finalUrl": "https://kirsehirmanset.com/",
+      "scores": {
+        "performance": 50,
+        "accessibility": 90,
+        "bestPractices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp": 3045.1885,
+        "lcp": 10385.394,
+        "cls": 0,
+        "tbt": 671.9999999999991,
+        "speedIndex": 4622.578376706539,
+        "ttfb": 673
+      },
+      "displayMetrics": {
+        "fcp": "3.0 s",
+        "lcp": "10.4 s",
+        "cls": "0",
+        "tbt": "670 ms",
+        "speedIndex": "4.6 s",
+        "ttfb": "Root document took 670 ms"
+      },
+      "lcpElement": "",
+      "failedAudits": [
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0,
+          "displayValue": "10.4 s"
+        },
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "server-response-time",
+          "title": "Reduce initial server response time",
+          "score": 0,
+          "displayValue": "Root document took 670 ms"
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "score": 0,
+          "displayValue": "1 cookie found"
+        },
+        {
+          "id": "mainthread-work-breakdown",
+          "title": "Minimize main-thread work",
+          "score": 0,
+          "displayValue": "4.9 s"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "target-size",
+          "title": "Touch targets do not have sufficient size or spacing.",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "displayValue": "Est savings of 52 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0,
+          "displayValue": "Est savings of 139 KiB"
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "displayValue": "1 failure reason"
+        },
+        {
+          "id": "document-latency-insight",
+          "title": "Document request latency",
+          "score": 0,
+          "displayValue": "Est savings of 570 ms"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0,
+          "displayValue": "Est savings of 2,432 KiB"
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 1,750 ms"
+        },
+        {
+          "id": "interactive",
+          "title": "Time to Interactive",
+          "score": 0.13,
+          "displayValue": "13.0 s"
+        },
+        {
+          "id": "max-potential-fid",
+          "title": "Max Potential First Input Delay",
+          "score": 0.24,
+          "displayValue": "360 ms"
+        },
+        {
+          "id": "total-blocking-time",
+          "title": "Total Blocking Time",
+          "score": 0.44,
+          "displayValue": "670 ms"
+        }
+      ]
     },
     {
       "url": "https://kirsehirmanset.com/",
       "mode": "desktop",
-      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/ --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/01-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+      "lighthouseVersion": "13.4.1",
+      "fetchedAt": "2027-01-02T12:22:17.636Z",
+      "finalUrl": "https://kirsehirmanset.com/",
+      "scores": {
+        "performance": 77,
+        "accessibility": 94,
+        "bestPractices": 73,
+        "seo": 100
+      },
+      "metrics": {
+        "fcp": 1827.032,
+        "lcp": 2524.0575,
+        "cls": 0.0051714191604863985,
+        "tbt": 9,
+        "speedIndex": 1861.4972618089914,
+        "ttfb": 585
+      },
+      "displayMetrics": {
+        "fcp": "1.8 s",
+        "lcp": "2.5 s",
+        "cls": "0.005",
+        "tbt": "10 ms",
+        "speedIndex": "1.9 s",
+        "ttfb": "Root document took 590 ms"
+      },
+      "lcpElement": "",
+      "failedAudits": [
+        {
+          "id": "errors-in-console",
+          "title": "Browser errors were logged to the console",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "third-party-cookies",
+          "title": "Uses third-party cookies",
+          "score": 0,
+          "displayValue": "1 cookie found"
+        },
+        {
+          "id": "color-contrast",
+          "title": "Background and foreground colors do not have a sufficient contrast ratio.",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "heading-order",
+          "title": "Heading elements are not in a sequentially-descending order",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "unused-css-rules",
+          "title": "Reduce unused CSS",
+          "score": 0,
+          "displayValue": "Est savings of 52 KiB"
+        },
+        {
+          "id": "unused-javascript",
+          "title": "Reduce unused JavaScript",
+          "score": 0,
+          "displayValue": "Est savings of 139 KiB"
+        },
+        {
+          "id": "inspector-issues",
+          "title": "Issues were logged in the `Issues` panel in Chrome Devtools",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "bf-cache",
+          "title": "Page prevented back/forward cache restoration",
+          "score": 0,
+          "displayValue": "1 failure reason"
+        },
+        {
+          "id": "font-display-insight",
+          "title": "Font display",
+          "score": 0,
+          "displayValue": "Est savings of 50 ms"
+        },
+        {
+          "id": "forced-reflow-insight",
+          "title": "Forced reflow",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "lcp-discovery-insight",
+          "title": "LCP request discovery",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "network-dependency-tree-insight",
+          "title": "Network dependency tree",
+          "score": 0,
+          "displayValue": ""
+        },
+        {
+          "id": "render-blocking-insight",
+          "title": "Render-blocking requests",
+          "score": 0,
+          "displayValue": "Est savings of 720 ms"
+        },
+        {
+          "id": "first-contentful-paint",
+          "title": "First Contentful Paint",
+          "score": 0.37,
+          "displayValue": "1.8 s"
+        },
+        {
+          "id": "largest-contentful-paint",
+          "title": "Largest Contentful Paint",
+          "score": 0.46,
+          "displayValue": "2.5 s"
+        },
+        {
+          "id": "unsized-images",
+          "title": "Image elements do not have explicit `width` and `height`",
+          "score": 0.5,
+          "displayValue": ""
+        },
+        {
+          "id": "total-byte-weight",
+          "title": "Avoid enormous network payloads",
+          "score": 0.5,
+          "displayValue": "Total size was 9,723 KiB"
+        },
+        {
+          "id": "unminified-css",
+          "title": "Minify CSS",
+          "score": 0.5,
+          "displayValue": "Est savings of 4 KiB"
+        },
+        {
+          "id": "cache-insight",
+          "title": "Use efficient cache lifetimes",
+          "score": 0.5,
+          "displayValue": "Est savings of 23 KiB"
+        },
+        {
+          "id": "image-delivery-insight",
+          "title": "Improve image delivery",
+          "score": 0.5,
+          "displayValue": "Est savings of 6,689 KiB"
+        }
+      ]
+    }
+  ],
+  "errors": [
+    {
+      "url": "https://kirsehirmanset.com/haber/2027-resmi-tatil-takvimi-hangi-tatil-hangi-gune-denk-geliyor-hafta-sonuyla-birlesen-tatiller-ve-kopru-gunleri",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/2027-resmi-tatil-takvimi-hangi-tatil-hangi-gune-denk-geliyor-hafta-sonuyla-birlesen-tatiller-ve-kopru-gunleri --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/02-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/2027-resmi-tatil-takvimi-hangi-tatil-hangi-gune-denk-geliyor-hafta-sonuyla-birlesen-tatiller-ve-kopru-gunleri",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/2027-resmi-tatil-takvimi-hangi-tatil-hangi-gune-denk-geliyor-hafta-sonuyla-birlesen-tatiller-ve-kopru-gunleri --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/02-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/elektrik-piyasasinda-tavan-fiyat-7-bin-500-tlye-yukseltildi",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/elektrik-piyasasinda-tavan-fiyat-7-bin-500-tlye-yukseltildi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/03-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/elektrik-piyasasinda-tavan-fiyat-7-bin-500-tlye-yukseltildi",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/elektrik-piyasasinda-tavan-fiyat-7-bin-500-tlye-yukseltildi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/03-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/ara-geri-agirma-kurallari-degisti-retici-nereye-basvuracak-hangi-belgeler-istenecek-eksik-basvuruya-ne-olacak",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/ara-geri-agirma-kurallari-degisti-retici-nereye-basvuracak-hangi-belgeler-istenecek-eksik-basvuruya-ne-olacak --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/04-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/ara-geri-agirma-kurallari-degisti-retici-nereye-basvuracak-hangi-belgeler-istenecek-eksik-basvuruya-ne-olacak",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/ara-geri-agirma-kurallari-degisti-retici-nereye-basvuracak-hangi-belgeler-istenecek-eksik-basvuruya-ne-olacak --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/04-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/memurlarin-2027-yili-yurt-disi-harcirahlari-belli-oldu-dunya-gazetesi",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/memurlarin-2027-yili-yurt-disi-harcirahlari-belli-oldu-dunya-gazetesi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/05-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/memurlarin-2027-yili-yurt-disi-harcirahlari-belli-oldu-dunya-gazetesi",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/memurlarin-2027-yili-yurt-disi-harcirahlari-belli-oldu-dunya-gazetesi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/05-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/gumrukte-30-euro-duzenlemesi-kimleri-kapsiyor-dunya-gazetesi",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/gumrukte-30-euro-duzenlemesi-kimleri-kapsiyor-dunya-gazetesi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/06-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/gumrukte-30-euro-duzenlemesi-kimleri-kapsiyor-dunya-gazetesi",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/gumrukte-30-euro-duzenlemesi-kimleri-kapsiyor-dunya-gazetesi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/06-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/cep-telefonu-otomobil-ve-gidada-2027-gumruk-tarife-cetveli-yayimlandi",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/cep-telefonu-otomobil-ve-gidada-2027-gumruk-tarife-cetveli-yayimlandi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/07-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/cep-telefonu-otomobil-ve-gidada-2027-gumruk-tarife-cetveli-yayimlandi",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/cep-telefonu-otomobil-ve-gidada-2027-gumruk-tarife-cetveli-yayimlandi --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/07-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/2027-tarim-kredileri-yeni-limitler-ve-faiz-indirim-oranlari",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/2027-tarim-kredileri-yeni-limitler-ve-faiz-indirim-oranlari --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/08-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/2027-tarim-kredileri-yeni-limitler-ve-faiz-indirim-oranlari",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/2027-tarim-kredileri-yeni-limitler-ve-faiz-indirim-oranlari --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/08-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/kira-artis-orani-ocak-2027-son-durum-ocak-ayi-kira-artis-orani-ne-zaman-belli-olacak-ocak-ayi-kira-artisi-yuzde-kac-olacak",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/kira-artis-orani-ocak-2027-son-durum-ocak-ayi-kira-artis-orani-ne-zaman-belli-olacak-ocak-ayi-kira-artisi-yuzde-kac-olacak --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/09-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/kira-artis-orani-ocak-2027-son-durum-ocak-ayi-kira-artis-orani-ne-zaman-belli-olacak-ocak-ayi-kira-artisi-yuzde-kac-olacak",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/kira-artis-orani-ocak-2027-son-durum-ocak-ayi-kira-artis-orani-ne-zaman-belli-olacak-ocak-ayi-kira-artisi-yuzde-kac-olacak --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/09-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/yilbasi-gecesi-kar-surprizi-var-mi-meteoroloji-5-gunluk-haritayi-yayinladi-istanbul-izmir-ve-ankarada-hava-durumu-nasil",
+      "mode": "mobile",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/yilbasi-gecesi-kar-surprizi-var-mi-meteoroloji-5-gunluk-haritayi-yayinladi-istanbul-izmir-ve-ankarada-hava-durumu-nasil --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/10-mobile.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo"
+    },
+    {
+      "url": "https://kirsehirmanset.com/haber/yilbasi-gecesi-kar-surprizi-var-mi-meteoroloji-5-gunluk-haritayi-yayinladi-istanbul-izmir-ve-ankarada-hava-durumu-nasil",
+      "mode": "desktop",
+      "error": "Command failed: npx lighthouse@13.4.1 https://kirsehirmanset.com/haber/yilbasi-gecesi-kar-surprizi-var-mi-meteoroloji-5-gunluk-haritayi-yayinladi-istanbul-izmir-ve-ankarada-hava-durumu-nasil --quiet --output=json --output-path=/home/runner/work/kirsehir-manset-lighthouse/kirsehir-manset-lighthouse/data/reports/10-desktop.json --chrome-flags=--headless --no-sandbox --disable-dev-shm-usage --only-categories=performance,accessibility,best-practices,seo --preset=desktop"
     }
   ]
 }
